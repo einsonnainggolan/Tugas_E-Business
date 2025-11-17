@@ -1,0 +1,58 @@
+{
+	"info": {
+		"_postman_id": "d59645b4-3be2-40ac-af81-5e01f6fd430d",
+		"name": "tugas-6",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49798133",
+		"_collection_link": "https://einsonnainggolan04-8110266.postman.co/workspace/Einson-nainggolan's-Workspace~8ddb0a9f-d0b3-4911-874b-c04a904d4887/collection/49798133-d59645b4-3be2-40ac-af81-5e01f6fd430d?action=share&source=collection_link&creator=49798133"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Kopi Hitam\",\r\n  \"price\": 15000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/items",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"items"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/items",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"items"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
